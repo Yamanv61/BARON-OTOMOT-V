@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Baron Otomotiv</title>
+    <link rel="stylesheet" href="iletisim.css">
+</head>
+<body>
+  <header>
+    <h1>Baron Otomotiv</h1>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="araclar.html">Araçlar</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="iletisim">
+      <h2>Bize Ulaşın</h2>
+      <p>Araçlarımız hakkında bilgi almak veya randevu oluşturmak için bizimle iletişime geçebilirsiniz.</p>
+
+      <h3>İletişim Bilgilerimiz</h3>
+      <p><strong>Adres:</strong> Oto Galericiler Sitesi, No: 14, İstanbul</p>
+      <p><strong>Telefon:</strong> 0 (212) 555 01 34</p>
+      <p><strong>E-posta:</strong> info@baronotomotiv.com</p>
+      <p><strong>Çalışma Saatleri:</strong> Pazartesi - Cumartesi (09:00 - 19:00)</p>
+    </section>
+
+    <section class="form-alani">
+      <h3>İletişim Formu</h3>
+      <form action="#" method="post">
+        <p>
+          <label for="ad">Adınız Soyadınız:</label><br>
+          <input type="text" id="ad" name="ad" required>
+        </p>
+
+        <p>
+          <label for="telefon">Telefon Numaranız:</label><br>
+          <input type="tel" id="telefon" name="telefon" required>
+        </p>
+
+        <p>
+          <label for="mesaj">Mesajınız:</label><br>
+          <textarea id="mesaj" name="mesaj" rows="4" cols="35" required></textarea>
+        </p>
+
+        <button type="submit" class="buton">Gönder</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
